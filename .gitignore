@@ -1,0 +1,12 @@
+/bin/
+.env
+.env.*
+!.env.example
+coverage.out
+*.test
+.DS_Store
+Thumbs.db
+.cloud-attachments/
+.freebuff/
+.vscode/
+.idea/

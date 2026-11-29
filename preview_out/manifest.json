@@ -1,0 +1,888 @@
+{
+  "service": "readkit",
+  "version": "1.0.0",
+  "samples": [
+    "loopgamer",
+    "readkit",
+    "resong"
+  ],
+  "presets": [
+    {
+      "id": "sand",
+      "label": "Warm Sand",
+      "accent": "#C48B52",
+      "accent2": "#E2B77A",
+      "canvas": "#0E0C0A",
+      "surface": "#181410"
+    },
+    {
+      "id": "indigo",
+      "label": "Electric Indigo",
+      "accent": "#6E7FFF",
+      "accent2": "#A5B4FC",
+      "canvas": "#090B16",
+      "surface": "#111426"
+    },
+    {
+      "id": "sage",
+      "label": "Forest Sage",
+      "accent": "#6B9E78",
+      "accent2": "#A3D4AF",
+      "canvas": "#090F0B",
+      "surface": "#101A13"
+    },
+    {
+      "id": "amber",
+      "label": "Golden Amber",
+      "accent": "#D99538",
+      "accent2": "#F5CA78",
+      "canvas": "#100D07",
+      "surface": "#1B160D"
+    },
+    {
+      "id": "steel",
+      "label": "Cold Steel",
+      "accent": "#7A98B8",
+      "accent2": "#AEC8E2",
+      "canvas": "#0A0D12",
+      "surface": "#121720"
+    },
+    {
+      "id": "clay",
+      "label": "Terracotta Clay",
+      "accent": "#C27252",
+      "accent2": "#E6A082",
+      "canvas": "#110C0A",
+      "surface": "#1B1310"
+    },
+    {
+      "id": "graphite",
+      "label": "Studio Graphite",
+      "accent": "#9098A3",
+      "accent2": "#C3CBD6",
+      "canvas": "#0C0D0F",
+      "surface": "#15171A"
+    },
+    {
+      "id": "ember",
+      "label": "Volcanic Ember",
+      "accent": "#DE653C",
+      "accent2": "#F7966F",
+      "canvas": "#110A08",
+      "surface": "#1C100C"
+    },
+    {
+      "id": "matrix",
+      "label": "Phosphor Matrix",
+      "accent": "#38C172",
+      "accent2": "#7CE6A6",
+      "canvas": "#060D08",
+      "surface": "#0C1810"
+    },
+    {
+      "id": "mono",
+      "label": "Pure Monochrome",
+      "accent": "#EDEDED",
+      "accent2": "#FFFFFF",
+      "canvas": "#090909",
+      "surface": "#131313"
+    },
+    {
+      "id": "nord",
+      "label": "Nordic Frost",
+      "accent": "#88C0D0",
+      "accent2": "#81A1C1",
+      "canvas": "#1B202A",
+      "surface": "#232936"
+    },
+    {
+      "id": "dracula",
+      "label": "Dracula Neon",
+      "accent": "#BD93F9",
+      "accent2": "#FF79C6",
+      "canvas": "#13141C",
+      "surface": "#1D1F2B"
+    },
+    {
+      "id": "tokyo",
+      "label": "Tokyo Night",
+      "accent": "#7AA2F7",
+      "accent2": "#BB9AF7",
+      "canvas": "#10121C",
+      "surface": "#181B29"
+    },
+    {
+      "id": "catppuccin",
+      "label": "Catppuccin Mocha",
+      "accent": "#CBA6F7",
+      "accent2": "#89DCEB",
+      "canvas": "#11111B",
+      "surface": "#181825"
+    },
+    {
+      "id": "sunset",
+      "label": "Cyber Sunset",
+      "accent": "#F472B6",
+      "accent2": "#FB923C",
+      "canvas": "#120A14",
+      "surface": "#1D1020"
+    }
+  ],
+  "assets": [
+    "hero",
+    "banner",
+    "bento",
+    "profile",
+    "terminal",
+    "languages",
+    "stats",
+    "runtime",
+    "findings",
+    "pulse",
+    "stack",
+    "structure",
+    "architecture",
+    "network",
+    "quickstart"
+  ],
+  "formats": [
+    "markdown",
+    "json",
+    "csv",
+    "pdf",
+    "audit",
+    "tree",
+    "folders",
+    "files",
+    "mindmap",
+    "card"
+  ],
+  "modes": [
+    "dark",
+    "light"
+  ],
+  "files": [
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "hero",
+      "file": "assets/hero.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "banner",
+      "file": "assets/banner.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "bento",
+      "file": "assets/bento.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "profile",
+      "file": "assets/profile.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "terminal",
+      "file": "assets/terminal.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "languages",
+      "file": "assets/languages.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "stats",
+      "file": "assets/stats.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "runtime",
+      "file": "assets/runtime.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "findings",
+      "file": "assets/findings.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "pulse",
+      "file": "assets/pulse.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "stack",
+      "file": "assets/stack.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "structure",
+      "file": "assets/structure.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "architecture",
+      "file": "assets/architecture.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "network",
+      "file": "assets/network.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "quickstart",
+      "file": "assets/quickstart.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "hero",
+      "file": "assets/hero-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "banner",
+      "file": "assets/banner-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "bento",
+      "file": "assets/bento-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "profile",
+      "file": "assets/profile-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "terminal",
+      "file": "assets/terminal-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "languages",
+      "file": "assets/languages-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "stats",
+      "file": "assets/stats-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "runtime",
+      "file": "assets/runtime-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "findings",
+      "file": "assets/findings-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "pulse",
+      "file": "assets/pulse-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "stack",
+      "file": "assets/stack-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "structure",
+      "file": "assets/structure-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "architecture",
+      "file": "assets/architecture-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "network",
+      "file": "assets/network-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "quickstart",
+      "file": "assets/quickstart-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "hero",
+      "file": "preview_out/loopgamer/assets/hero.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "banner",
+      "file": "preview_out/loopgamer/assets/banner.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "bento",
+      "file": "preview_out/loopgamer/assets/bento.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "profile",
+      "file": "preview_out/loopgamer/assets/profile.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "terminal",
+      "file": "preview_out/loopgamer/assets/terminal.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "languages",
+      "file": "preview_out/loopgamer/assets/languages.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "stats",
+      "file": "preview_out/loopgamer/assets/stats.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "runtime",
+      "file": "preview_out/loopgamer/assets/runtime.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "findings",
+      "file": "preview_out/loopgamer/assets/findings.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "pulse",
+      "file": "preview_out/loopgamer/assets/pulse.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "stack",
+      "file": "preview_out/loopgamer/assets/stack.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "structure",
+      "file": "preview_out/loopgamer/assets/structure.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "architecture",
+      "file": "preview_out/loopgamer/assets/architecture.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "network",
+      "file": "preview_out/loopgamer/assets/network.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "dark",
+      "asset": "quickstart",
+      "file": "preview_out/loopgamer/assets/quickstart.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "hero",
+      "file": "preview_out/loopgamer/assets/hero-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "banner",
+      "file": "preview_out/loopgamer/assets/banner-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "bento",
+      "file": "preview_out/loopgamer/assets/bento-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "profile",
+      "file": "preview_out/loopgamer/assets/profile-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "terminal",
+      "file": "preview_out/loopgamer/assets/terminal-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "languages",
+      "file": "preview_out/loopgamer/assets/languages-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "stats",
+      "file": "preview_out/loopgamer/assets/stats-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "runtime",
+      "file": "preview_out/loopgamer/assets/runtime-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "findings",
+      "file": "preview_out/loopgamer/assets/findings-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "pulse",
+      "file": "preview_out/loopgamer/assets/pulse-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "stack",
+      "file": "preview_out/loopgamer/assets/stack-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "structure",
+      "file": "preview_out/loopgamer/assets/structure-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "architecture",
+      "file": "preview_out/loopgamer/assets/architecture-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "network",
+      "file": "preview_out/loopgamer/assets/network-light.svg"
+    },
+    {
+      "sample": "loopgamer",
+      "mode": "light",
+      "asset": "quickstart",
+      "file": "preview_out/loopgamer/assets/quickstart-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "hero",
+      "file": "preview_out/readkit/assets/hero.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "banner",
+      "file": "preview_out/readkit/assets/banner.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "bento",
+      "file": "preview_out/readkit/assets/bento.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "profile",
+      "file": "preview_out/readkit/assets/profile.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "terminal",
+      "file": "preview_out/readkit/assets/terminal.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "languages",
+      "file": "preview_out/readkit/assets/languages.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "stats",
+      "file": "preview_out/readkit/assets/stats.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "runtime",
+      "file": "preview_out/readkit/assets/runtime.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "findings",
+      "file": "preview_out/readkit/assets/findings.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "pulse",
+      "file": "preview_out/readkit/assets/pulse.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "stack",
+      "file": "preview_out/readkit/assets/stack.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "structure",
+      "file": "preview_out/readkit/assets/structure.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "architecture",
+      "file": "preview_out/readkit/assets/architecture.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "network",
+      "file": "preview_out/readkit/assets/network.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "dark",
+      "asset": "quickstart",
+      "file": "preview_out/readkit/assets/quickstart.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "hero",
+      "file": "preview_out/readkit/assets/hero-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "banner",
+      "file": "preview_out/readkit/assets/banner-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "bento",
+      "file": "preview_out/readkit/assets/bento-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "profile",
+      "file": "preview_out/readkit/assets/profile-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "terminal",
+      "file": "preview_out/readkit/assets/terminal-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "languages",
+      "file": "preview_out/readkit/assets/languages-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "stats",
+      "file": "preview_out/readkit/assets/stats-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "runtime",
+      "file": "preview_out/readkit/assets/runtime-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "findings",
+      "file": "preview_out/readkit/assets/findings-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "pulse",
+      "file": "preview_out/readkit/assets/pulse-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "stack",
+      "file": "preview_out/readkit/assets/stack-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "structure",
+      "file": "preview_out/readkit/assets/structure-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "architecture",
+      "file": "preview_out/readkit/assets/architecture-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "network",
+      "file": "preview_out/readkit/assets/network-light.svg"
+    },
+    {
+      "sample": "readkit",
+      "mode": "light",
+      "asset": "quickstart",
+      "file": "preview_out/readkit/assets/quickstart-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "hero",
+      "file": "preview_out/resong/assets/hero.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "banner",
+      "file": "preview_out/resong/assets/banner.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "bento",
+      "file": "preview_out/resong/assets/bento.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "profile",
+      "file": "preview_out/resong/assets/profile.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "terminal",
+      "file": "preview_out/resong/assets/terminal.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "languages",
+      "file": "preview_out/resong/assets/languages.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "stats",
+      "file": "preview_out/resong/assets/stats.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "runtime",
+      "file": "preview_out/resong/assets/runtime.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "findings",
+      "file": "preview_out/resong/assets/findings.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "pulse",
+      "file": "preview_out/resong/assets/pulse.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "stack",
+      "file": "preview_out/resong/assets/stack.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "structure",
+      "file": "preview_out/resong/assets/structure.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "architecture",
+      "file": "preview_out/resong/assets/architecture.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "network",
+      "file": "preview_out/resong/assets/network.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "dark",
+      "asset": "quickstart",
+      "file": "preview_out/resong/assets/quickstart.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "hero",
+      "file": "preview_out/resong/assets/hero-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "banner",
+      "file": "preview_out/resong/assets/banner-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "bento",
+      "file": "preview_out/resong/assets/bento-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "profile",
+      "file": "preview_out/resong/assets/profile-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "terminal",
+      "file": "preview_out/resong/assets/terminal-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "languages",
+      "file": "preview_out/resong/assets/languages-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "stats",
+      "file": "preview_out/resong/assets/stats-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "runtime",
+      "file": "preview_out/resong/assets/runtime-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "findings",
+      "file": "preview_out/resong/assets/findings-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "pulse",
+      "file": "preview_out/resong/assets/pulse-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "stack",
+      "file": "preview_out/resong/assets/stack-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "structure",
+      "file": "preview_out/resong/assets/structure-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "architecture",
+      "file": "preview_out/resong/assets/architecture-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "network",
+      "file": "preview_out/resong/assets/network-light.svg"
+    },
+    {
+      "sample": "resong",
+      "mode": "light",
+      "asset": "quickstart",
+      "file": "preview_out/resong/assets/quickstart-light.svg"
+    }
+  ],
+  "gallery": "preview_out/index.html",
+  "liveApi": "GET /gallery (todos os presets, com estado em URL)"
+}
