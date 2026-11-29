@@ -56,10 +56,10 @@ func main() {
 	demo := samples["readkit"]
 
 	badges := map[string]badge{
-		"license-badge.svg": {"license", "MIT", "#7FB896"},
-		"version-badge.svg": {"version", "v1.0.0", "#A5834F"},
-		"status-badge.svg":  {"status", "stable", "#6E7FFF"},
-		"routes-badge.svg":  {"routes", "17", "#E2B77A"},
+		"license-badge.svg": {"license", "MIT", "#9ECE6A"},
+		"version-badge.svg": {"version", "v1.0.0", "#7AA2F7"},
+		"status-badge.svg":  {"status", "stable", "#9ECE6A"},
+		"routes-badge.svg":  {"routes", "17", "#BB9AF7"},
 	}
 	for file, b := range badges {
 		must(os.WriteFile(filepath.Join(assetDir, file), []byte(badgeSVG(b)), 0o644))
@@ -131,11 +131,11 @@ func badgeSVG(b badge) string {
 	valueW := len(b.value)*7 + 22
 	w := labelW + valueW
 	return fmt.Sprintf(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d 28" width="%d" height="28" role="img" aria-label="%s: %s">`+
-		`<rect width="%d" height="28" rx="5" fill="#201912"/>`+
-		`<path d="M5 0h%dv28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5z" fill="#2C241D"/>`+
+		`<rect width="%d" height="28" rx="5" fill="#10121C"/>`+
+		`<path d="M5 0h%dv28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5z" fill="#181B29"/>`+
 		`<path d="M%d 0h%da5 5 0 0 1 5 5v18a5 5 0 0 1-5 5h-%dz" fill="%s"/>`+
-		`<text x="%d" y="18.5" fill="#A79B8C" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">%s</text>`+
-		`<text x="%d" y="18.5" fill="#F5F1EA" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="600" text-anchor="middle">%s</text>`+
+		`<text x="%d" y="18.5" fill="#7882A8" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">%s</text>`+
+		`<text x="%d" y="18.5" fill="#C0CAF5" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="600" text-anchor="middle">%s</text>`+
 		`</svg>`,
 		w, w, html.EscapeString(b.label), html.EscapeString(b.value),
 		w, labelW, labelW, valueW, w-5, b.color,

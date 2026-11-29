@@ -300,7 +300,7 @@ func NetworkSVG(p core.Project) string {
 		if i >= 2 {
 			break
 		}
-		pill(&b, 28+float64(i)*190, 116, clipText(v.Name, 18), rgba(t.Warn, 0.1), t.Warn, rgba(t.Text, 0.72), 1, 0.3, t)
+		pill(&b, 28+float64(i)*190, 116, clipText(v.Name, 18), rgba(t.Accent2, 0.1), t.Accent2, rgba(t.Text, 0.72), 1, 0.3, t)
 	}
 	b.WriteString(`</svg>`)
 	return b.String()
